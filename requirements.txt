@@ -71,7 +71,7 @@ protobuf==6.33.6
     # via
     #   ortools
     #   streamlit
-pyarrow==26.0.0
+pyarrow==26.0.1
     # via streamlit
 pydantic==2.14.1
     # via or-solver-streamlit
